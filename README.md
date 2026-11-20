@@ -1,6 +1,6 @@
 # Emanuel Bento
 
-Webflow developer and motion designer in Porto. I build websites where motion carries the idea, and open source GSAP components for Webflow.
+UI/UX designer and Webflow developer near Porto. I design interfaces and design systems, prototype them in code, and build open source GSAP components for Webflow.
 
 **Now:** [Arco](https://github.com/emanuelbento/arco-components), a library of GSAP components with Client-First classes, ready to drop into a Webflow build. [See it live in the Lab](https://emanuelbento.pt/lab).
 
